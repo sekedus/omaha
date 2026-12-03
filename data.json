@@ -728,6 +728,11 @@
     "tag": "Google_Play_Games_Beta",
     "appid": "{47B07D71-505D-4665-AFD4-4972A30C6530}",
     "versions": {
+      "26.11.949.1": {
+        "download": "https://dl.google.com/release2/Play/adlqmt6gjmko5qbjpmthoscjlt6a_26.11.949.1/HPE-26.11.949.1-CIP.exe",
+        "size": 913834600,
+        "sha256": "b6d44531c243c5661173db9775a044609ef97b370c1a3bac048b18dd8358314a"
+      },
       "26.11.281.2": {
         "download": "https://dl.google.com/release2/Play/axrqoymbqxoqvyyx2afisq7ngu_26.11.281.2/HPE-26.11.281.2-CIP.exe",
         "size": 910388248,
@@ -1025,6 +1030,11 @@
     "tag": "GPG_Developer_Emulator_Stable",
     "appid": "{C601E9A4-03B0-4188-843E-80058BF16EF9}",
     "versions": {
+      "26.11.949.1": {
+        "download": "https://dl.google.com/release2/Play/advtnv2xgksku5hipklchxkytfnq_26.11.949.1/HPE-26.11.949.1-CIP_3pdev_prod.exe",
+        "size": 829215152,
+        "sha256": "167aceb85ba5214ded49eca36c4e45a73399376476b9307c264a49260c29c764"
+      },
       "26.11.281.0": {
         "download": "https://dl.google.com/release2/Play/lcyd6z5begxfzdatybszi3glgu_26.11.281.0/HPE-26.11.281.0-CIP_3pdev_prod.exe",
         "size": 825831872,
