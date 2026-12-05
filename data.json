@@ -1219,6 +1219,11 @@
     "tag": "Google_Earth_Pro",
     "appid": "{65E60E95-0DE9-43FF-9F3F-4F7D2DFF04B5}",
     "versions": {
+      "7.3.7.1463": {
+        "download": "https://dl.google.com/release2/Earth/dilw2cl2kywzqwlahyqbylfyu4_7.3.7.1463/googleearth-win-pro-7.3.7.1463-x86.exe",
+        "size": 80594584,
+        "sha256": "6f616738d0847697231abcb984c886a0a1e64482460a573a76d62f5a674d5110"
+      },
       "7.3.7.1327": {
         "download": "https://dl.google.com/release2/Earth/adntfh2xuk7hzghqbu2wlhqheenq_7.3.7.1327/googleearth-win-pro-7.3.7.1327-x86.exe",
         "size": 79992472,
@@ -1246,6 +1251,11 @@
     "tag": "Google_Earth_Pro_64",
     "appid": "{65E60E95-0DE9-43FF-9F3F-4F7D2DFF04B5}",
     "versions": {
+      "7.3.7.1463": {
+        "download": "https://dl.google.com/release2/Earth/acvehkaknyz7gjngsmi7l2xdxtla_7.3.7.1463/googleearth-win-pro-7.3.7.1463-x64.exe",
+        "size": 101355160,
+        "sha256": "0897d627818311981934d72aeef6e1a21b7d267a40e1f3919f27c6de817fd5fd"
+      },
       "7.3.7.1327": {
         "download": "https://dl.google.com/release2/Earth/fnndz6bt2usy3ez2s7f3i6aq6i_7.3.7.1327/googleearth-win-pro-7.3.7.1327-x64.exe",
         "size": 100802200,
