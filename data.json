@@ -738,6 +738,11 @@
     "tag": "Google_Play_Games_Beta",
     "appid": "{47B07D71-505D-4665-AFD4-4972A30C6530}",
     "versions": {
+      "26.11.1167.1": {
+        "download": "https://dl.google.com/release2/Play/lvqesyrkjbfspkssz6fhk2iiuq_26.11.1167.1/HPE-26.11.1167.1-CIP.exe",
+        "size": 914674728,
+        "sha256": "44b2ac1caee9a002c73fde22f20789cf9683743435ee3f43e1e657488a03e119"
+      },
       "26.11.949.1": {
         "download": "https://dl.google.com/release2/Play/adlqmt6gjmko5qbjpmthoscjlt6a_26.11.949.1/HPE-26.11.949.1-CIP.exe",
         "size": 913834600,
