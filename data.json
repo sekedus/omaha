@@ -1045,6 +1045,11 @@
     "tag": "GPG_Developer_Emulator_Stable",
     "appid": "{C601E9A4-03B0-4188-843E-80058BF16EF9}",
     "versions": {
+      "26.11.1167.1": {
+        "download": "https://dl.google.com/release2/Play/acede324dtyuevduw2qjceyxrmzq_26.11.1167.1/HPE-26.11.1167.1-CIP_3pdev_prod.exe",
+        "size": 829930208,
+        "sha256": "736ba0ce30229599e4a7d9f15bbb79f17632605edbdd2b3a1532443f57a9f9f1"
+      },
       "26.11.949.1": {
         "download": "https://dl.google.com/release2/Play/advtnv2xgksku5hipklchxkytfnq_26.11.949.1/HPE-26.11.949.1-CIP_3pdev_prod.exe",
         "size": 829215152,
