@@ -4,6 +4,11 @@
     "tag": "Google_Chrome",
     "appid": "{8A69D345-D564-463C-AFF1-A69D9E530F96}",
     "versions": {
+      "159.0.8154.108": {
+        "download": "https://dl.google.com/release2/chrome/begxtrkwbbl6vsy6wrbjogz7sm_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
+        "size": 444143016,
+        "sha256": "1d67f515c333b84aedbd3c92971af6bc4841f2d0bc7302bcc6bf775c7880b85e"
+      },
       "159.0.8154.59": {
         "download": "https://dl.google.com/release2/chrome/amw3llaqrpzolwj2ohfx5oglly_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
         "size": 443451816,
@@ -371,6 +376,11 @@
     "tag": "Google_Chrome_64",
     "appid": "{8A69D345-D564-463C-AFF1-A69D9E530F96}",
     "versions": {
+      "159.0.8154.108": {
+        "download": "https://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
+        "size": 543071656,
+        "sha256": "a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76"
+      },
       "159.0.8154.59": {
         "download": "https://dl.google.com/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
         "size": 543097256,
