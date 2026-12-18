@@ -4,6 +4,11 @@
     "tag": "Google_Chrome",
     "appid": "{8A69D345-D564-463C-AFF1-A69D9E530F96}",
     "versions": {
+      "159.0.8154.113": {
+        "download": "https://dl.google.com/release2/chrome/acthc42zhiquf2n5l475c7ptb4qa_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe",
+        "size": 443933096,
+        "sha256": "32d1b88b206344a779ed6f92032ed16ac9280516eca733bbc22467513c2531f7"
+      },
       "159.0.8154.108": {
         "download": "https://dl.google.com/release2/chrome/begxtrkwbbl6vsy6wrbjogz7sm_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
         "size": 444143016,
@@ -376,6 +381,11 @@
     "tag": "Google_Chrome_64",
     "appid": "{8A69D345-D564-463C-AFF1-A69D9E530F96}",
     "versions": {
+      "159.0.8154.113": {
+        "download": "https://dl.google.com/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe",
+        "size": 543382440,
+        "sha256": "4e16a0e8bc94b24c0218ddc69caf5cb1c053026f4d4249a242e65dc3e965137c"
+      },
       "159.0.8154.108": {
         "download": "https://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
         "size": 543071656,
@@ -748,6 +758,11 @@
     "tag": "Google_Play_Games_Beta",
     "appid": "{47B07D71-505D-4665-AFD4-4972A30C6530}",
     "versions": {
+      "26.12.154.2": {
+        "download": "https://dl.google.com/release2/Play/acnqlqcsqmrtesvsizzrwykfc2eq_26.12.154.2/HPE-26.12.154.2-CIP.exe",
+        "size": 914599736,
+        "sha256": "a2331608ecf5ae6cd9fdf9841f2f927cb463b5990ae9c81f8d7cbde36285dc31"
+      },
       "26.12.154.0": {
         "download": "https://dl.google.com/release2/Play/kkoghgqndripnx5cunm3n5wzti_26.12.154.0/HPE-26.12.154.0-CIP.exe",
         "size": 914585248,
